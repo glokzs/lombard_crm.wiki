@@ -6,7 +6,6 @@
       <th scope="col">Ответственный</th>
       <th scope="col">Запланированно (часов)</th>
       <th scope="col">Затрачено (часов)</th>
-
     </tr>
   </thead>
   <tbody>
@@ -83,7 +82,7 @@
     <tr>
       <th scope="row">11</th>
       <td><a href="https://github.com/glokzs/lombard_crm/issues/11">Авторизация пользователя</a></td>
-      <td>Куаныш</td>
+      <td>Евгений</td>
       <td>30 минут</td>
       <td>30 минут</td>
     </tr>
@@ -104,7 +103,7 @@
     <tr>
       <th scope="row">14</th>
       <td><a href="https://github.com/glokzs/lombard_crm/issues/14">Узнать у заказчика, по каким полям нужно вести поиск клиента</a></td>
-      <td>Куаныш</td>
+      <td>Евгений</td>
       <td>30 минут</td>
       <td>30 минут</td>
     </tr>
@@ -132,7 +131,7 @@
     <tr>
       <th scope="row">19</th>
       <td><a href="https://github.com/glokzs/lombard_crm/issues/19">Узнать у заказчика какие поля должны быть для описания состояния товара.</a></td>
-      <td>Куаныш</td>
+      <td>Акрам</td>
       <td>30 минут</td>
       <td>30 минут</td>
     </tr>
@@ -195,7 +194,7 @@
     <tr>
       <th scope="row">28</th>
       <td><a href="https://github.com/glokzs/lombard_crm/issues/28">Добавить флаг модели User</a></td>
-      <td>Куаныш</td>
+      <td>Евгений</td>
       <td>30 минут</td>
       <td>30 минут</td>
     </tr>
@@ -209,28 +208,28 @@
     <tr>
       <th scope="row">30</th>
       <td><a href="https://github.com/glokzs/lombard_crm/issues/30">Добавить кнопку выхода</a></td>
-      <td>Куаныш</td>
+      <td>Евгений</td>
       <td>30 минут</td>
       <td>30 минут</td>
     </tr>
     <tr>
       <th scope="row">31</th>
       <td><a href="https://github.com/glokzs/lombard_crm/issues/31">Создание страницы личный кабинет админа</a></td>
-      <td>Куаныш</td>
+      <td>Евгений</td>
       <td>30 минут</td>
       <td>30 минут</td>
     </tr>
     <tr>
       <th scope="row">32</th>
       <td><a href="https://github.com/glokzs/lombard_crm/issues/32">При вводе неправильного имейла сайт валится</a></td>
-      <td>Куаныш</td>
+      <td>Евгений</td>
       <td>30 минут</td>
       <td>30 минут</td>
     </tr>
     <tr>
       <th scope="row">33</th>
       <td><a href="https://github.com/glokzs/lombard_crm/issues/33">Добавить user_type в модель User</a></td>
-      <td>Куаныш</td>
+      <td>Евгений</td>
       <td>30 минут</td>
       <td>30 минут</td>
     </tr>
