@@ -276,235 +276,186 @@
   </thead>
   <tbody>
     <tr>
-      <th scope="row">1</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/1">Выполнить начальную миграцию</a></td>
-      <td>Куаныш</td>
-      <td>30 минут</td>
-      <td>30 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">2</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/2">Создать суперпользователя</a></td>
-      <td>Куаныш</td>
-      <td>10 минут</td>
-      <td>10 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">3</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/3">Создать кастомную модель пользователя</a></td>
-      <td>Куаныш</td>
-      <td>30 минут</td>
-      <td>30 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">4</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/4">Создать кастомную модель клиента</a></td>
-      <td>Куаныш</td>
-      <td>30 минут</td>
-      <td>30 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">5</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/5">Создать список клиентов с возможностью добавления новых клиентов</a></td>
-      <td>Куаныш</td>
-      <td>30 минут</td>
-      <td>30 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">6</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/6">Создать модель - "Документ"</a></td>
-      <td>Куаныш</td>
-      <td>30 минут</td>
-      <td>30 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">7</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/7">Переделать accounts/models.py в пакет</a></td>
-      <td>Куаныш</td>
-      <td>30 минут</td>
-      <td>30 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">8</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/8">Создать модель критерий</a></td>
-      <td>Куаныш</td>
-      <td>10 минут</td>
-      <td>7 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">9</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/9">Добавить файл urls.py в приложение accounts</a></td>
-      <td>Куаныш</td>
-      <td>30 минут</td>
-      <td>30 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">10</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/10">Добавить файл urls.py в приложение pawnshop</a></td>
-      <td>Куаныш</td>
-      <td>30 минут</td>
-      <td>30 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">11</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/11">Авторизация пользователя</a></td>
-      <td>Евгений</td>
-      <td>2 часа</td>
-      <td>3 часа</td>
-    </tr>
-    <tr>
-      <th scope="row">12</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/12">Создать представление "Документ"</a></td>
-      <td>Куаныш</td>
-      <td>30 минут</td>
-      <td>30 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">13</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/13">Сделать поиск клиентов регистронезависимым</a></td>
-      <td>Куаныш</td>
-      <td>30 минут</td>
-      <td>30 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">14</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/14">Узнать у заказчика, по каким полям нужно вести поиск клиента</a></td>
-      <td>Евгений</td>
-      <td>10 минут</td>
-      <td>10 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">15</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/15">Передавать client_pk через url </a></td>
-      <td>Куаныш</td>
-      <td>5 минут</td>
-      <td>5 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">16</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/16">Стилизовать форму добавления клиентов</a></td>
-      <td>Куаныш</td>
-      <td>5 минут</td>
-      <td>24 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">17</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/17">Стилизовать форму добавления подтверждающего документа</a></td>
-      <td>Куаныш</td>
-      <td>10 минут</td>
-      <td>12 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">19</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/19">Узнать у заказчика какие поля должны быть для описания состояния товара.</a></td>
+      <th scope="row">35</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/35">Добавить страницу для подсчета итоговой суммы займа</a></td>
       <td>Акрам</td>
-      <td>10 минут</td>
-      <td>10 минут</td>
+      <td>1:30</td>
+      <td>2:00</td>
     </tr>
-    <tr>
-      <th scope="row">20</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/20">Переделать pawnshop/views.py в пакет</a></td>
+<tr>
+      <th scope="row">36</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/36">Добавить папку media в .gitignore</a></td>
       <td>Куаныш</td>
-      <td>5 минут</td>
-      <td>6 минут</td>
+      <td>0:02</td>
+      <td>0:06</td>
     </tr>
-    <tr>
-      <th scope="row">21</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/21">Создать модель категории предметов залога</a></td>
+<tr>
+      <th scope="row">37</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/37">Убрать папку media из индексации гита</a></td>
       <td>Куаныш</td>
-      <td>5 минут</td>
-      <td>4 минут</td>
+      <td>0:05</td>
+      <td>0:04</td>
     </tr>
-    <tr>
-      <th scope="row">22</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/22">Создать модель подкатегории предметов залога</a></td>
-      <td>Куаныш</td>
-      <td>10 минут</td>
-      <td>7 минут</td>
+<tr>
+      <th scope="row">38</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/38">Добавить модель займа</a></td>
+      <td>Акрам</td>
+      <td>0:30</td>
+      <td>0:45</td>
     </tr>
-    <tr>
-      <th scope="row">23</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/23">Переделать models.py в пакет</a></td>
-      <td>Куаныш</td>
-      <td>5 минут</td>
-      <td>6 минут</td>
+<tr>
+      <th scope="row">39</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/39">Уменьшить размер кнопки</a></td>
+      <td>Акрам</td>
+      <td>0:10</td>
+      <td>0:04</td>
     </tr>
-    <tr>
-      <th scope="row">24</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/24">Добавить моделям строковое представление</a></td>
-      <td>Куаныш</td>
-      <td>5 минут</td>
-      <td>7 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">25</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/25">Добавить модель CriteriaPledgeItem</a></td>
-      <td>Куаныш</td>
-      <td>1 час</td>
-      <td>8 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">26</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/26">Добавить модель PledgeItem</a></td>
-      <td>Куаныш</td>
-      <td>10 минут</td>
-      <td>12 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">27</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/27">Добавить страницу выбора предмета залога</a></td>
-      <td>Куаныш</td>
-      <td>5 минут</td>
-      <td>6 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">28</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/28">Добавить флаг модели User</a></td>
+<tr>
+      <th scope="row">40</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/40">Изменить страницу личного кабинета администратора</a></td>
       <td>Евгений</td>
-      <td>30 минут</td>
-      <td>23 минут</td>
+      <td>1:00</td>
+      <td>1:00</td>
     </tr>
-    <tr>
-      <th scope="row">29</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/29">Добавить на страницу добавления предмета залога выбор подкатегорий</a></td>
+<tr>
+      <th scope="row">41</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/41">Реализовать хранение client_pk в сессии</a></td>
+      <td>Акрам</td>
+      <td>1:00</td>
+      <td>0:30</td>
+    </tr>
+<tr>
+      <th scope="row">42</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/42">Реализовать хранение recent_client_pk созданного клиента в сессии</a></td>
+      <td>Акрам</td>
+      <td>1:00</td>
+      <td>1:00</td>
+    </tr>
+<tr>
+      <th scope="row">43</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/43">Исправить форму создания подтверждающего документа</a></td>
+      <td>Евгений</td>
+      <td>0:30</td>
+      <td>0:18</td>
+    </tr>
+<tr>
+      <th scope="row">44</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/44">Добавить внешний ключ category в модель PledgeItem</a></td>
+      <td>Акрам</td>
+      <td>0:30</td>
+      <td>0:10</td>
+    </tr>
+<tr>
+      <th scope="row">45</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/45">Добавить поле interest_rate в модель Category</a></td>
+      <td>Акрам</td>
+      <td>0:15</td>
+      <td>0:10</td>
+    </tr>
+<tr>
+      <th scope="row">46</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/46">Переделать forms.py в пакет</a></td>
       <td>Куаныш</td>
-      <td>1 час</td>
-      <td>2 часа 25 минут</td>
+      <td>0:30</td>
+      <td>0:22</td>
     </tr>
-    <tr>
-      <th scope="row">30</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/30">Добавить кнопку выхода</a></td>
-      <td>Евгений</td>
-      <td>15 минут</td>
-      <td>18 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">31</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/31">Создание страницы личный кабинет админа</a></td>
-      <td>Евгений</td>
-      <td>3 часа</td>
-      <td>7 часов 30 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">32</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/32">При вводе неправильного имейла сайт валится</a></td>
-      <td>Евгений</td>
-      <td>30 минут</td>
-      <td>1 час 21 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">33</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/33">Добавить user_type в модель User</a></td>
-      <td>Евгений</td>
-      <td>10 мин</td>
-      <td>20 минут</td>
-    </tr>
-    <tr>
-      <th scope="row">34</th>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/34">Удалить метки на необязательных полях в форме создания предмета залога</a></td>
+<tr>
+      <th scope="row">47</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/47">Исправить структуру проекта</a></td>
       <td>Куаныш</td>
-      <td>5 минут</td>
-      <td>3 минуты</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+<tr>
+      <th scope="row">48</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/48">Кнопка [Добавить] в user/detail.html по добавлению пользователей</a></td>
+      <td>Евгений</td>
+      <td>1:00</td>
+      <td>2:37</td>
+    </tr>
+<tr>
+      <th scope="row">49</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/49">Пофиксить метод _get_category_choices()</a></td>
+      <td>Куаныш</td>
+      <td>0:05</td>
+      <td>0:02</td>
+    </tr>
+<tr>
+      <th scope="row">50</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/50">Обновить файл стилей</a></td>
+      <td>Куаныш</td>
+      <td>0:02</td>
+      <td>0:03</td>
+    </tr>
+<tr>
+      <th scope="row">51</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/51">Удалить лишний код на странице личного кабинета</a></td>
+      <td>Евгений</td>
+      <td>0:05</td>
+      <td>0:15</td>
+    </tr>
+<tr>
+      <th scope="row">52</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/52">Добавить LoanCalculateAjaxView в pawnshop/loan_views.py</a></td>
+      <td>Евгений</td>
+      <td>1:00</td>
+      <td>2:30</td>
+    </tr>
+<tr>
+      <th scope="row">53</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/53">Отсортировать поля в PledgeItemForm</a></td>
+      <td>Акрам</td>
+      <td>0:10</td>
+      <td>0:12</td>
+    </tr>
+<tr>
+      <th scope="row">54</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/54">Заменить кнопку аккаунта на dropdown</a></td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+<tr>
+      <th scope="row">55</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/55">Добавить модель FakeOperation</a></td>
+      <td>Евгений</td>
+      <td>0:10</td>
+      <td>0:21</td>
+    </tr>
+<tr>
+      <th scope="row">56</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/56">Добавить кнопку Это фейк на странице добавления залогового имущества</a></td>
+      <td>Евгений</td>
+      <td>0:05</td>
+      <td>0:03</td>
+    </tr>
+<tr>
+      <th scope="row">57</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/57">Поменять порядок полей в UserForm</a></td>
+      <td>Евгений</td>
+      <td>0:10</td>
+      <td>0:10</td>
+    </tr>
+<tr>
+      <th scope="row">58</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/58">Поменять порядок вывода имени и отчества в графе "ФИО"</a></td>
+      <td>Евгений</td>
+      <td>0:10</td>
+      <td>0:13</td>
+    </tr>
+<tr>
+      <th scope="row">59</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/59">Провалидировать форму LoanCreateForm по формуле</a></td>
+      <td>Акрам</td>
+      <td>1:00</td>
+      <td>-</td>
+    </tr>
+<tr>
+      <th scope="row">60</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/60">Сделать подсчет общей суммы займа динамической</a></td>
+      <td>Куаныш</td>
+      <td>1:00</td>
+      <td>0:48</td>
     </tr>
 
 
@@ -514,9 +465,17 @@
 ***
 
 
-**Все что запланировали сделать за данную итерацию- выполнили в срок, даже по сути чуть больше потому что изначально планировалось сделать только функционал, 
-до выбора категорий, но в итоге реализовали модели пользователей с регистрацией, успели создать модели критерий, и в целом структуировали проект так что бы весь фукнцианал, модели, представления, 
-файлы ссылками были отсортированы  для маштабируемости и удобства для чтения. ну и что бы было что показать заказчику, поработали над внешним видом.
-В итоге заказчик остался доволен тем что мы ему продемонстрировали, особых корректировок не было внесено(те что были скорее касались 
-пока еще не существующего функционала).**
+Надо было сделать:
+- Страницу добавления займа
+- Калькулятор общей суммы займа
+- Добавить кнопку "Это фейк" при добавлении залогового имущества
+- Добавить логику добавления фейкового залогового имущества
+
+Что сделали:
+- Страницу добавления займа
+- Калькулятор общей суммы займа
+- Добавить кнопку "Это фейк" при добавлении залогового имущества
+
+Что не сделали:
+- Добавить логику добавления фейкового залогового имущества
 ***
