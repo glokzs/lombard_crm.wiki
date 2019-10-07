@@ -60,14 +60,17 @@
       <th scope="row">Евгений</th>
       <td>15:40</td>
       <td>22:00</td>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/61">#61</a> Тикеты</td>
+      <td>
+        <a href="https://github.com/glokzs/lombard_crm/issues/61">#61</a> Тикеты</td>
       <td>7:40</td>
     </tr>
     <tr>
       <th scope="row">Акрам</th>
       <td>18:55</td>
       <td>21:45</td>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/68"> #68</a></td>
+      <td>
+        <a href="https://github.com/glokzs/lombard_crm/issues/68"> #68</a>
+      </td>
       <td>3:05</td>
     </tr>
   </tbody>
@@ -91,8 +94,7 @@
       <td>9:30</td>
       <td>10:30</td>
       <td> Реализовал тикеты:
-                            <a href="https://github.com/glokzs/lombard_crm/issues/63">#63</a>
-                            
+  <a href="https://github.com/glokzs/lombard_crm/issues/63">#63</a>
       </td>
       <td>1:00</td>
     </tr>
@@ -128,19 +130,21 @@
   <tbody>
     <tr>
       <th scope="row">Куаныш</th>
-      <td>__:__</td>
-      <td>__:__</td>
+      <td>19:00</td>
+      <td>03:00</td>
       <td>
-                            ______
+          <a href="https://github.com/glokzs/lombard_crm/issues/75">#75.</a> Перерыв 2:00
       </td>
-      <td>2:30</td>
+      <td>06:00</td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
-      <td>14:00</td>
-      <td>__:__</td>
-      <td> Заполнение отчета, тикетов.</td>
-      <td>2:00</td>
+      <td>14:55</td>
+      <td>21:55</td>
+      <td>
+      Занимался отчетами. Перерыв 2:30
+      </td>
+      <td>5:30</td>
     </tr>
     <tr>
       <th scope="row">Акрам</th>
@@ -167,26 +171,25 @@
   <tbody>
     <tr>
       <th scope="row">Куаныш</th>
-      <td>18:55</td>
-      <td>20:55</td>
-      <td>выполнил тикеты <a href="https://github.com/glokzs/lombard_crm/issues/23">#23</a>
-                          <a href="https://github.com/glokzs/lombard_crm/issues/8">#8</a>
+      <td>____</td>
+      <td>___:___</td>
+      <td>_______
       </td>
-      <td>2:00</td>
+      <td>___:___</td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
-      <td>13:37</td>
-      <td>22:00</td>
-      <td>написание и отладка методов по авторизации и отправки писем с подтверждением.</td>
-      <td>8:23</td>
+      <td>___:___</td>
+      <td>___:___</td>
+      <td>_________</td>
+      <td>___:___</td>
     </tr>
     <tr>
       <th scope="row">Акрам</th>
-      <td>19:00</td>
-      <td>21:45</td>
-      <td>написанием wiki, и тикетов</td>
-      <td>2:45</td>
+      <td>13:00</td>
+      <td>14:00</td>
+      <td>#65</td>
+      <td>01:00</td>
     </tr>
   </tbody>
 </table>
@@ -206,27 +209,24 @@
   <tbody>
     <tr>
       <th scope="row">Куаныш</th>
-      <td>14:00</td>
-      <td>18:30</td>
-      <td>Выполнены тикеты:<a href="https://github.com/glokzs/lombard_crm/issues/17">#17</a>
-                          <a href="https://github.com/glokzs/lombard_crm/issues/21">#21</a>
-                          <a href="https://github.com/glokzs/lombard_crm/issues/22">#22</a>
-                          <a href="https://github.com/glokzs/lombard_crm/issues/23">#23</a></td>
-      <td>4:30</td>
+      <td>___:___</td>
+      <td>___:___</td>
+      <td>________</td>
+      <td>___:___</td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
-      <td>13:00</td>
-      <td>19:15</td>
-      <td>создание логирования супер админа, кнопки выхода авторизации, написание тикета.</td>
-      <td>6:15</td>
+      <td>___:___</td>
+      <td>___:___</td>
+      <td>____________</td>
+      <td>___:___</td>
     </tr>
     <tr>
       <th scope="row">Акрам</th>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>___:___</td>
+      <td>___:___</td>
+      <td>____________</td>
+      <td>___:___</td>
     </tr>
   </tbody>
 </table>
@@ -246,26 +246,24 @@
   <tbody>
     <tr>
       <th scope="row">Куаныш</th>
-      <td>19:00</td>
-      <td>22:00</td>
+      <td>00:00</td>
+      <td>00:00</td>
       <td>встреча с заказчиком</td>
       <td>3:00</td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
-      <td>15:00</td>
+      <td>17:50</td>
       <td>21:20</td>
-      <td>Написанием тикетов:
-                           <a href="https://github.com/glokzs/lombard_crm/issues/33">#33</a> и 
-                           <a href="https://github.com/glokzs/lombard_crm/issues/31">#31</a>, встреча с заказчиком, написание комментов со встречи.</td>
-      <td>6:20</td>
+      <td>Отчет</td>
+      <td>00:00</td>
     </tr>
     <tr>
       <th scope="row">Акрам</th>
-      <td>19:00</td>
-      <td>21:00</td>
-      <td> Занимался написанием Вики, встреча с заказчиком</td>
-      <td>2:00</td>
+      <td>15:30</td>
+      <td>17:17</td>
+      <td> #76</td>
+      <td>03:43</td>
     </tr>
   </tbody>
 </table>
