@@ -16,14 +16,14 @@
       <td>20:00</td>
       <td>22:20</td>
       <td> <a href="https://github.com/glokzs/lombard_crm/issues/60">#60</a>
-      <td>2:20</td>
+      <td>02:20</td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
       <td>16:10</td>
       <td>19:40</td>
       <td> Расписание билетов, анализ прошлых отчётов, составление плана, на неделю.
-      <td>3:30</td>
+      <td>03:30</td>
     </tr>
     <tr>
       <th scope="row">Акрам</th>
@@ -31,7 +31,7 @@
       <td>21:45</td>
       <td> <a href="https://github.com/glokzs/lombard_crm/59">#59</a> 
         Провалидировал форму LoanCreateForm по формуле
-      <td>3:35</td>
+      <td>03:35</td>
     </tr>
   </tbody>
 </table>
@@ -54,7 +54,7 @@
       <td>22:00</td>
       <td><a href="https://github.com/glokzs/lombard_crm/issues/63"> #63</a>, 
           </td>
-      <td>3:00</td>
+      <td>03:00</td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
@@ -62,7 +62,7 @@
       <td>22:00</td>
       <td>
         <a href="https://github.com/glokzs/lombard_crm/issues/61">#61</a> Тикеты</td>
-      <td>7:40</td>
+      <td>07:40</td>
     </tr>
     <tr>
       <th scope="row">Акрам</th>
@@ -71,7 +71,7 @@
       <td>
         <a href="https://github.com/glokzs/lombard_crm/issues/68"> #68</a>
       </td>
-      <td>3:05</td>
+      <td>03:05</td>
     </tr>
   </tbody>
 </table>
@@ -96,14 +96,14 @@
       <td> Реализовал тикеты:
   <a href="https://github.com/glokzs/lombard_crm/issues/63">#63</a>
       </td>
-      <td>1:00</td>
+      <td>01:00</td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
       <td>14:00</td>
       <td>15:40</td>
       <td>Занимася тикетами, отчетом, вопросами к встречи с заказчиками.</td>
-      <td>1:40</td>
+      <td>01:40</td>
     </tr>
     <tr>
       <th scope="row">Акрам</th>
@@ -144,7 +144,7 @@
       <td>
       Занимался отчетами. Перерыв 2:30
       </td>
-      <td>5:30</td>
+      <td>05:30</td>
     </tr>
     <tr>
       <th scope="row">Акрам</th>
@@ -230,9 +230,8 @@
     </tr>
   </tbody>
 </table>
-
-
 <h3>Понедельник</h3>
+
 <table>
   <thead>
     <tr>
@@ -246,24 +245,24 @@
   <tbody>
     <tr>
       <th scope="row">Куаныш</th>
-      <td>00:00</td>
-      <td>00:00</td>
-      <td>встреча с заказчиком</td>
-      <td>3:00</td>
+      <td>14:00</td>
+      <td>21:00</td>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/78">#78</a>. Встреча с заказчиком. перерыв 3 часа.</a></td>
+      <td>04:00</td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
       <td>17:50</td>
       <td>21:20</td>
-      <td>Отчет</td>
-      <td>00:00</td>
+      <td>Встреча с заказчиками. Отчет со встречи. Вопросы к заказчикам.</td>
+      <td>03:30</td>
     </tr>
     <tr>
       <th scope="row">Акрам</th>
-      <td>15:30</td>
-      <td>17:17</td>
-      <td> #76</td>
-      <td>03:43</td>
+      <td>19:00</td>
+      <td>20:40</td>
+      <td> Встреча с заказчиками</td>
+      <td>01:40</td>
     </tr>
   </tbody>
 </table>
@@ -286,20 +285,58 @@
   </thead>
   <tbody>
     <tr>
-      <th scope="row">1</th>
-      <td>_____________Задача</td>
-      <td>_____________имя</td>
-      <td>_____________время</td>
-      <td>_____________время</td>
+      <th scope="row">63</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/63">Создание критериев к залог имуществу </a></td>
+      <td>Куаныш</td>
+      <td>03:00</td>
+      <td>04:00</td>
     </tr>
-  
+  <tr>
+      <th scope="row">68</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/68">Сверстать страницу со списком кредитов </a></td>
+      <td>Акрам</td>
+      <td>04:00</td>
+      <td>01:00</td>
+    </tr>
 
+  <tr>
+      <th scope="row">74</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/74">Воссоздать беспрерывный опыт в использовании сайта со стороны оценщика-кассира </a></td>
+      <td>Куаныш</td>
+      <td>02:00</td>
+      <td>00:35</td>
+    </tr>
+
+ <tr>
+      <th scope="row">62</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/62">Передавать client_pk через url </a></td>
+      <td>Куаныш</td>
+      <td>02:00</td>
+      <td>01:50</td>
+    </tr>
+ <tr>
+      <th scope="row">59</th>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/59">Провалидировать форму LoanCreateForm по формуле </a></td>
+      <td>Акрам</td>
+      <td>01:00</td>
+      <td>03:00</td>
+    </tr>
   </tbody>
 </table>
 
 ***
 
-
 **Отчет по запланированным задачам
-_________
+
+### План на #week3 - статус выполнения: 
+
+<ol>
+    <li>Добавление займа - выполнено; </li>
+    <li>Доработка логики по созданию займа - выполняется добавление займа, кроме добавдения залогового билета;</li>
+    <li>Отображение страницы с займами - выполнено; </li>
+    <li>Авторизация: организация прав доступа для пользователей - не выполнено до конца, консультируемся с Андреем и с Алексеем;</li>
+    <li>Передача заказчику информации по результатам работы за неделю, обсуждение проделанной работы и дальнейщего вектора развития - выполнено.</li>
+    <li>Документирование проекта - не выполнено правильно, от Андрея получены комментарии к исправлению.</li>
+</ol>
+
 ***
