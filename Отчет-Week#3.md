@@ -29,7 +29,7 @@
       <th scope="row">Акрам</th>
       <td>18:10</td>
       <td>21:45</td>
-      <td> <a href="https://github.com/glokzs/lombard_crm/59">#59</a> 
+      <td> <a href="https://github.com/glokzs/lombard_crm/issues/59">#59</a> 
         Провалидировал форму LoanCreateForm по формуле
       <td>03:35</td>
     </tr>
