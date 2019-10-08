@@ -316,7 +316,7 @@
     </tr>
 
  <tr>
-      <th scope="row">78</th>
+      <th scope="row">76</th>
       <td><a href="https://github.com/glokzs/lombard_crm/issues/76">email пользователя должен быть уникальным
  </a></td>
       <td>Акрам</td>
