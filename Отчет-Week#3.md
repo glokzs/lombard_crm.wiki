@@ -259,10 +259,10 @@
     </tr>
     <tr>
       <th scope="row">Акрам</th>
-      <td>19:00</td>
+      <td>15:30</td>
       <td>20:40</td>
-      <td> Встреча с заказчиками</td>
-      <td>01:40</td>
+      <td> <a href="https://github.com/glokzs/lombard_crm/issues/76">#76</a>.Встреча с заказчиками. Перерыв: 1:43</td>
+      <td>03:27</td>
     </tr>
   </tbody>
 </table>
