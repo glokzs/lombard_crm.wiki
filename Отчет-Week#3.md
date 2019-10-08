@@ -353,7 +353,7 @@
   <tbody>
     <tr>
       <th scope="row">Куаныш</th>
-      <td>17:27</td>
+      <td>16:20</td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
