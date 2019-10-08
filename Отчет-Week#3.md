@@ -324,6 +324,29 @@
   </tbody>
 </table>
 
+*** 
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Имя</th>
+      <th scope="col">Общее кол-во часов</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Куаныш</th>
+      <td>17:27</td>
+    </tr>
+    <tr>
+      <th scope="row">Евгений</th>
+      <td>21:50</td>
+    </tr>
+    <tr>
+      <th scope="row">Акрам</th>
+      <td>17:27</td>
+    </tr>
+  </tbody>
+</table>
 ***
 
 **Отчет по запланированным задачам
