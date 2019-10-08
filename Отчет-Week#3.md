@@ -148,10 +148,10 @@
     </tr>
     <tr>
       <th scope="row">Акрам</th>
-      <td>__:__</td>
-      <td>__:__</td>
-      <td>_____</td>
-      <td>__:__</td>
+      <td>18:55</td>
+      <td>21:40</td>
+      <td> Тикет <a href="https://github.com/glokzs/lombard_crm/issues/65 ">#65.</a> распределением прав доступа пользователей через админку</td>
+      <td>2:45</td>
     </tr>
   </tbody>
 </table>
