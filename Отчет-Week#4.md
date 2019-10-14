@@ -15,10 +15,10 @@
   <tbody>
     <tr>
       <th scope="row">Куаныш</th>
-      <td> </td>
-      <td> </td>
-      <td> </td>
-      <td> </td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
@@ -92,10 +92,10 @@
   <tbody>
     <tr>
       <th scope="row">Куаныш</th>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
@@ -129,10 +129,10 @@
   <tbody>
     <tr>
       <th scope="row">Куаныш</th>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
@@ -226,7 +226,7 @@
       <td>23:00</td>
       <td>01:00</td>
       <td>Занимался тикетом <a href="https://github.com/glokzs/lombard_crm/issues/66">#66</a></td>
-      <td></td>
+      <td>2 часа</td>
     </tr>
   </tbody>
 </table>
@@ -249,6 +249,13 @@
       <td>03:00</td>
       <td>Занимался тикетом <a href="https://github.com/glokzs/lombard_crm/issues/75">#75</a></td>
       <td>4 часа</td>
+    </tr>
+    <tr>
+      <th scope="row">Куаныш</th>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
@@ -274,20 +281,198 @@
 <table class="table">
   <thead class="thead-dark">
     <tr>
-      <th scope="col"># Тикета</th>
-      <th scope="col"># Title Тикета</th>
+      <th scope="col">#Тикета</th>
+      <th scope="col">Title Тикета</th>
       <th scope="col">Ответственный</th>
       <th scope="col">Запланированно (часов)</th>
       <th scope="col">Затрачено (часов)</th>
+      <th scope="col">Статус</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <th scope="row"></th>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
+    </tr>
+<tr>
+      <th scope="row">#Тикета</th>
+      <td>Title Тикета</td>
+      <td>Ответственный</td>
+      <td>Запланированно</td>
+      <td>Затрачено</td>
+      <td>Статус</td>
     </tr>
 
   </tbody>
