@@ -252,29 +252,58 @@
     </tr>
     <tr>
       <th scope="row">Куаныш</th>
-      <td> </td>
-      <td> </td>
-      <td> </td>
-      <td> </td>
+      <td>19:00</td>
+      <td>21:00</td>
+      <td>Занимался тикетом #75</td>
+      <td>2 часа</td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>18:00</td>
+      <td>21:00</td>
+      <td>анализ систем авторизации пользователей</td>
+      <td>3 часа</td>
     </tr>
     <tr>
       <th scope="row">Акрам</th>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>13:00</td>
+      <td>17:10</td>
+      <td>Написанием отчета</td>
+      <td>4 часа 10 мин</td>
+    </tr>
+    <tr>
+      <th scope="row">Акрам</th>
+      <td>18:30</td>
+      <td>21:00</td>
+      <td>Написанием отчета, описание моделей в вики</td>
+      <td>2:30</td>
     </tr>
   </tbody>
 </table>
 
-***
-
+*** 
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Имя</th>
+      <th scope="col">Общее кол-во часов</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Куаныш</th>
+      <td>12 часов</td>
+    </tr>
+    <tr>
+      <th scope="row">Евгений</th>
+      <td>29 часов 37 мин</td>
+    </tr>
+    <tr>
+      <th scope="row">Акрам</th>
+      <td>22 часов 08 минут</td>
+    </tr>
+  </tbody>
+</table>
 ***
 
 
