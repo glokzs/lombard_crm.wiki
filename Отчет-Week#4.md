@@ -386,6 +386,14 @@
       <td>1 час</td>
       <td>Выполнено</td>
     </tr>
+<tr>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/88">88</a></th>
+      <td>Отображать в номерах кредитов актуальные номера в списке кредитов</td>
+      <td>Евгений</td>
+      <td>30 мин</td>
+      <td>1 час</td>
+      <td>Выполнено</td>
+    </tr>
   </tbody>
 </table>
 
