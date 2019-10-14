@@ -291,12 +291,12 @@
   </thead>
   <tbody>
     <tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/67"> 67</th>
+      <td>Переписать UserCreateView</td>
+      <td>Евгений</td>
+      <td>1 час</td>
+      <td>20мин</td>
+      <td>Выполнено</td>
     </tr>
 <tr>
       <th scope="row">#Тикета</th>
