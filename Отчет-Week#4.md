@@ -291,7 +291,7 @@
   </thead>
   <tbody>
     <tr>
-      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/67"> 67</th>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/67"> 67</a></th>
       <td>Переписать UserCreateView</td>
       <td>Евгений</td>
       <td>1 час</td>
@@ -299,182 +299,93 @@
       <td>Выполнено</td>
     </tr>
 <tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/69"> 69</a></th>
+      <td>Округление до целых в калькуляторе</td>
+      <td>Евгений</td>
+      <td>1 час</td>
+      <td>10мин</td>
+      <td>Выполнено</td>
+    </tr>
+    <tr>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/79"> 79</a></th>
+      <td>Верстка HTML версии залогового билета для печати</td>
+      <td>Акрам</td>
+      <td>2 часа</td>
+      <td>3 часа 30 минут</td>
+      <td>Выполнено</td>
+    </tr>
+    <tr>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/80">80</a></th>
+      <td>Внесение изменений в захардкоженный столбец "Вид залога" #80</td>
+      <td>Акрам</td>
+      <td>20 минут</td>
+      <td>30 минут</td>
+      <td>Выполнено</td>
     </tr>
 <tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/82">82</a></th>
+      <td>Округление созданного кредита до целых #82</td>
+      <td>Евгений</td>
+      <td>10 мин</td>
+      <td>10 мин</td>
+      <td>Выполнено</td>
     </tr>
 <tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/83">83</a></th>
+      <td>Создать тип прав "Аудитор"</td>
+      <td>Евгений</td>
+      <td>3 часа</td>
+      <td>4:30 часа</td>
+      <td>Выполнено</td>
     </tr>
 <tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/84">84</a></th>
+      <td>Устранение проблемы с логированием пользователей с разными правами доступа</td>
+      <td>Евгений</td>
+      <td>1 час</td>
+      <td>40мин</td>
+      <td>Выполнено</td>
     </tr>
 <tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/85">85</a></th>
+      <td>Создать тип прав Админ и Кассир</td>
+      <td>Евгений</td>
+      <td>20 мин</td>
+      <td>15 мин</td>
+      <td>Выполнено</td>
     </tr>
 <tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/86">86</a></th>
+      <td>Привязка юзеров на конкретному типу прав при регистрации на сайте.</td>
+      <td>Евгений</td>
+      <td>1 час</td>
+      <td>2 час</td>
+      <td>Выполнено</td>
     </tr>
 <tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/66">66</a></th>
+      <td>Создание версии залогового билета для печати</td>
+      <td>Акрам</td>
+      <td>5 часов</td>
+      <td>7 часов</td>
+      <td>Выполнено</td>
     </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
+    <tr>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/75">75</a></th>
+      <td>Реализовать возможность добавления нескольких залоговых имуществ к займу</td>
+      <td>Куаныш</td>
+      <td>5 часов</td>
+      <td> - </td>
+      <td>В работе</td>
     </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
+    <tr>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/87">87</a></th>
+      <td>Создать модель залогового билета</td>
+      <td>Евгений</td>
+      <td>1 час</td>
+      <td>1 час</td>
+      <td>Выполнено</td>
     </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
-    </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
-    </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
-    </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
-    </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
-    </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
-    </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
-    </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
-    </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
-    </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
-    </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
-    </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
-    </tr>
-<tr>
-      <th scope="row">#Тикета</th>
-      <td>Title Тикета</td>
-      <td>Ответственный</td>
-      <td>Запланированно</td>
-      <td>Затрачено</td>
-      <td>Статус</td>
-    </tr>
-
   </tbody>
 </table>
 
