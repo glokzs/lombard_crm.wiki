@@ -23,5 +23,5 @@ name | models.CharField(verbose_name='Имя подкатегории',max_lengt
 # Связи модели
 Название поля | Описание
 ------------- | ---------------
-category = models.ForeignKey('pawnshop.Category',related_name='subcategories',null=True,blank=True,default=None,verbose_name='Родительская категория',on_delete=models.CASCADE)
-subcategory = models.ForeignKey('pawnshop.Subcategory',related_name='subcategories',null=True,blank=True,default=None,verbose_name='Родительская подкатегория',on_delete=models.CASCADE)
+category | models.ForeignKey('pawnshop.Category',related_name='subcategories',null=True,blank=True,default=None,verbose_name='Родительская категория',on_delete=models.CASCADE)
+subcategory |  models.ForeignKey('pawnshop.Subcategory',related_name='subcategories',null=True,blank=True,default=None,verbose_name='Родительская подкатегория',on_delete=models.CASCADE)
