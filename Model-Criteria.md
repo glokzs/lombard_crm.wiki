@@ -15,7 +15,7 @@ name         | Название критерия
 # Структура валидаций
 Название поля | Описание
 ------------- | ---------------
-name = models.CharField(verbose_name='Название критерия',max_length=100,null=False,blank=False,default=None)
+name | models.CharField(verbose_name='Название критерия',max_length=100,null=False,blank=False,default=None)
 
 
 # Связи модели
