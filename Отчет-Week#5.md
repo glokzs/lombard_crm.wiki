@@ -15,29 +15,77 @@
   <tbody>
     <tr>
       <th scope="row">Куаныш</th>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
+      <td>19:00</td>
+      <td>20:00</td>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/75">#75</a></td>
+      <td>1 час</td>
     </tr>
     <tr>
       <th scope="row">Евгений</th>
-      <td>14:30</td>
-      <td>18:00</td>
-      <td>редактирование и дозаполнение отчета за #week3</td>
-      <td>3:30</td>
+      <td>14:00</td>
+      <td>15:30</td>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/92">#92</a></td>
+      <td>1,5 часа</td>
     </tr>
     <tr>
       <th scope="row">Акрам</th>
-      <td>12:40</td>
-      <td>15:33</td>
-      <td>Созданием тикетов, и планом на неделю</td>
-      <td>2:53</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
     </tr>
   </tbody>
 </table>
 
-
+<h3>Среда</h3>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Имя</th>
+      <th scope="col">Старт</th>
+      <th scope="col">Финиш</th>
+      <th scope="col">Задачи</th>
+      <th scope="col">Время</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Куаныш</th>
+      <td>19:00</td>
+      <td>21:00</td>
+      <td>Встреча с заказчиком</td>
+      <td>2 часа</td>
+    </tr>
+    <tr>
+      <th scope="row">Евгений</th>
+      <td>12:00</td>
+      <td>13:30</td>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/92">#92</a></td>
+      <td>1.5 часа</td>
+    </tr>
+    <tr>
+      <th scope="row">Евгений</th>
+      <td>19:00</td>
+      <td>21:00</td>
+      <td>Встреча с заказчиком</td>
+      <td>2 часа</td>
+    </tr>
+    <tr>
+      <th scope="row">Акрам</th>
+      <td>12:00</td>
+      <td>14:00</td>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/92">#92</a></td>
+      <td>2 часа</td>
+    </tr>
+    <tr>
+      <th scope="row">Акрам</th>
+      <td>18:50</td>
+      <td>20:50</td>
+      <td>Встреча с заказчиком</td>
+      <td>2 часа</td>
+    </tr>
+  </tbody>
+</table>
 
 <table class="table">
   <thead class="thead-dark">
