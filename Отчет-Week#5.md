@@ -24,7 +24,7 @@
       <th scope="row">Евгений</th>
       <td>14:00</td>
       <td>15:30</td>
-      <td><a href="https://github.com/glokzs/lombard_crm/issues/92">#92</a></td>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/89">#89</a></td>
       <td>1,5 часа</td>
     </tr>
     <tr>
