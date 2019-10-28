@@ -32,7 +32,7 @@
 
 |Имя|Старт|Финиш|Задачи|Время|
 |-----|-----|-----|-----|-----|
-|Куаныш|16:00 | 21:40 |<a href='https://github.com/glokzs/lombard_crm/issues/98'>#98<a>, <a href='https://github.com/glokzs/lombard_crm/issues/107'>#107<a>|--|
+|Куаныш|16:00 | 21:40 |<a href='https://github.com/glokzs/lombard_crm/issues/98'>#98<a>, <a href='https://github.com/glokzs/lombard_crm/issues/107'>#107<a>|5:40|
 |Евгений|16:00 | 17:00 |Тикеты, <a href='https://github.com/glokzs/lombard_crm/issues/99'>#99<a>|01:00|
 |Акрам|16:00 | 17:00 |<a href='https://github.com/glokzs/lombard_crm/issues/101'>#101<a>|1:00|
 
@@ -47,9 +47,9 @@
 
 |Имя | Общее кол-во часов|
 |---|--|
-|Куаныш|-- | 
-|Евгений|-- |
-|Акрам|-- |
+|Куаныш|12 | 
+|Евгений|15:30 |
+|Акрам|15 |
 
 |# Тикета|# Title Тикета|	Ответственный|	Запланированно (часов)|	Затрачено (часов)	|Статус|
 |--|--|--|--|--|--|
