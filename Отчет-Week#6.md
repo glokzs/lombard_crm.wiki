@@ -56,7 +56,7 @@
 |95|<a href='https://github.com/glokzs/lombard_crm/issues/95'>Переписать права: чтобы можно было назначать и регулировать права через админку<a>|Акрам|2:00|4:30|Выполнено|
 |104|<a href='https://github.com/glokzs/lombard_crm/issues/104'>Исправить ошибку уникальности поля email<a>|Акрам|0:30|0:20|Выполнено|
 |101|<a href='https://github.com/glokzs/lombard_crm/issues/101'>Отрегулировать ссылки в urls.py согласно уровням доступа<a> |Акрам|01:00|05:00|Выполнено|
-|101|--|--|--|--|--|	
-|101|--|--|--|--|--|
-|101|--|--|--|--|--|
-|101|--|--|--|--|--|
+|96|<a href='https://github.com/glokzs/lombard_crm/issues/96'>Добавить кнопку выкупа <a>|Куаныш|0:30|--|Выполнено|	
+|102|<a href='https://github.com/glokzs/lombard_crm/issues/102'>Добавить поле status в модель Loan <a>|Куаныш|0:30|0:30|Выполнено|
+|98|<a href='https://github.com/glokzs/lombard_crm/issues/98'>Добавить страницу выкупа <a>|Куаныш|2:00|01:40|Выполнено|
+|107|<a href='https://github.com/glokzs/lombard_crm/issues/98'>Обновить requirements.txt модулями для тестов<a>|Куаныш|0:10|0:10|Выполнено|
