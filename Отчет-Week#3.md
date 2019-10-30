@@ -376,15 +376,15 @@
   </thead>
   <tbody>
     <tr>
-      <th scope="row">Куаныш</th>
+      <th scope="row">Куаныш - Разработчик</th>
       <td>16:20</td>
     </tr>
     <tr>
-      <th scope="row">Евгений</th>
+      <th scope="row">Евгений - Капитан - аналитик</th>
       <td>21:50</td>
     </tr>
     <tr>
-      <th scope="row">Акрам</th>
+      <th scope="row">Акрам - Разработчик</th>
       <td>15:17</td>
     </tr>
   </tbody>
