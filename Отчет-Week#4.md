@@ -291,15 +291,15 @@
   </thead>
   <tbody>
     <tr>
-      <th scope="row">Куаныш</th>
+      <th scope="row">Куаныш - Разработчик</th>
       <td>12 часов</td>
     </tr>
     <tr>
-      <th scope="row">Евгений</th>
+      <th scope="row">Евгений - Разработчик</th>
       <td>29 часов 37 мин</td>
     </tr>
     <tr>
-      <th scope="row">Акрам</th>
+      <th scope="row">Акрам - Капитан - аналитик</th>
       <td>22 часов 08 минут</td>
     </tr>
   </tbody>
