@@ -257,6 +257,78 @@
   </thead>
   <tbody>
     <tr>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/103">#103</a></th>
+      <td>Переверстать залоговый билет вручную</td>
+      <td>Акрам</td>
+      <td>4 часа</td>
+      <td>3 часа 30 минут</td>
+      <td>Выполнено</td>
+    </tr>
+<tr>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/113">#113</a></th>
+      <td>Создать страницу со списком залоговых имуществ</td>
+      <td>Акрам</td>
+      <td>3 часа</td>
+      <td>1.5 часа</td>
+      <td>Выполнено</td>
+    </tr>
+<tr>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/116">#116</a></th>
+      <td>Добавить модальное окно для выкупа залога</td>
+      <td>Куаныш</td>
+      <td>2 часа</td>
+      <td>2 часа</td>
+      <td>Выполнено</td>
+    </tr>
+<tr>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/118">#118</a></th>
+      <td>Исправить баг с полями типа DateField</td>
+      <td>Куаныш</td>
+      <td>30 минут</td>
+      <td>25 минут</td>
+      <td>Выполнено</td>
+    </tr>
+<tr>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/115">#115</a></th>
+      <td>Расширить модель Loan</td>
+      <td>Акрам</td>
+      <td>20 минут</td>
+      <td>15 минут</td>
+      <td>Выполнено</td>
+    </tr>
+<tr>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/120">#120</a></th>
+      <td>Исправить отображение общих сумм в списке залоговых имуществ</td>
+      <td>Куаныш</td>
+      <td>15 минут</td>
+      <td>15 минут</td>
+      <td>Выполнено</td>
+    </tr>
+<tr>
+      <th scope="row">-</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+<tr>
+      <th scope="row">-</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+<tr>
+      <th scope="row">-</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+<tr>
       <th scope="row">-</th>
       <td>-</td>
       <td>-</td>
@@ -271,11 +343,17 @@
 
 Надо было сделать:
 - Создать страницу со списком залоговых имуществ
-- Продление залогового имущества
-- Продление залогового имущества со штрафом за просрочку
+- Продление продление кредита
+- Продление продление кредита со штрафом за просрочку
 - Написание тестов
+
 Что сделали:
+Создали страницу со списком залоговых имуществ, 
+переверстали залоговый билет для печати, 
+реализовали продление кредита,
+
+Покрыли тестами:
 
 Что не сделали:
-
+Продление продление кредита со штрафом за просрочку
 ***
