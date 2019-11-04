@@ -219,7 +219,7 @@
       <td>16:00</td>
       <td>21:00</td>
       <td>Тикеты <a href="https://github.com/glokzs/lombard_crm/issues/108">#108</a>,<a href="https://github.com/glokzs/lombard_crm/issues/109">#109</a>,<a href="https://github.com/glokzs/lombard_crm/issues/117">#117</a></td>
-      <td>-</td>
+      <td>5 часов</td>
     </tr>
 
   </tbody>
