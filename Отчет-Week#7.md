@@ -22,6 +22,186 @@
     </tr>
     <tr>
       <th scope="row">Акрам</th>
+      <td>22:10</td>
+      <td>23:30</td>
+      <td>Занимался написанием тикетов</td>
+      <td>1 час 20 минут</td>
+    </tr>    <tr>
+      <th scope="row">Евгений</th>
+      <td>15:00</td>
+      <td>16:00</td>
+      <td>Тикет<a href="https://github.com/glokzs/lombard_crm/issues/99">#99</a></td>
+      <td>1 час</td>
+    </tr>
+
+  </tbody>
+</table>
+
+<h3>Среда</h3>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Имя</th>
+      <th scope="col">Старт</th>
+      <th scope="col">Финиш</th>
+      <th scope="col">Задачи</th>
+      <th scope="col">Время</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Куаныш</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <th scope="row">Акрам</th>
+      <td>19:00</td>
+      <td>21:10</td>
+      <td>Занимался тикетом <a href="https://github.com/glokzs/lombard_crm/issues/113">#113</a>, написанием тикетов, заполнением вики</td>
+      <td>2 часа 10 минут</td>
+    </tr>    <tr>
+      <th scope="row">Евгений</th>
+      <td>16:00</td>
+      <td>20:55</td>
+      <td>Занимался тикетом<a href="https://github.com/glokzs/lombard_crm/issues/99">#99</a></td>
+      <td>5 часов</td>
+    </tr>
+
+  </tbody>
+</table>
+
+<h3>Четверг</h3>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Имя</th>
+      <th scope="col">Старт</th>
+      <th scope="col">Финиш</th>
+      <th scope="col">Задачи</th>
+      <th scope="col">Время</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Куаныш</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <th scope="row">Акрам</th>
+      <td>22:00</td>
+      <td>00:30</td>
+      <td>Занимался: тикет <a href="https://github.com/glokzs/lombard_crm/issues/113">#113</a></td>
+      <td>2 часа 30 минут</td>
+    </tr>    <tr>
+      <th scope="row">Евгений</th>
+      <td>15:00</td>
+      <td>16:30</td>
+      <td>Занимался тикетом<a href="https://github.com/glokzs/lombard_crm/issues/99">#99</a></td>
+      <td>1 час 30 минут</td>
+    </tr>
+
+  </tbody>
+</table>
+
+<h3>Пятница</h3>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Имя</th>
+      <th scope="col">Старт</th>
+      <th scope="col">Финиш</th>
+      <th scope="col">Задачи</th>
+      <th scope="col">Время</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Куаныш</th>
+      <td>22:00</td>
+      <td>00:25</td>
+      <td>Тикеты: <a href="https://github.com/glokzs/lombard_crm/issues/116">#116</a>, <a href="https://github.com/glokzs/lombard_crm/issues/118">#118</a></td>
+      <td>2 часа 30 минту</td>
+    </tr>
+    <tr>
+      <th scope="row">Акрам</th>
+      <td>17:30</td>
+      <td>21:40</td>
+      <td>Занимался тикетами <a href="https://github.com/glokzs/lombard_crm/issues/115">#115</a>, <a href="https://github.com/glokzs/lombard_crm/issues/103">#103</a></td>
+      <td>4 часа</td>
+    </tr>    <tr>
+      <th scope="row">Евгений</th>
+      <td>17:30</td>
+      <td>21:30</td>
+      <td>Занимался тикетом<a href="https://github.com/glokzs/lombard_crm/issues/99">#99</a></td>
+      <td>4 часа</td>
+    </tr>
+
+  </tbody>
+</table>
+
+<h3>Суббота</h3>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Имя</th>
+      <th scope="col">Старт</th>
+      <th scope="col">Финиш</th>
+      <th scope="col">Задачи</th>
+      <th scope="col">Время</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Куаныш</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <th scope="row">Акрам</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>    <tr>
+      <th scope="row">Евгений</th>
+      <td>16:00</td>
+      <td>21:20</td>
+      <td>тикет <a href="https://github.com/glokzs/lombard_crm/issues/108">#108</a></td>
+      <td>-</td>
+    </tr>
+
+  </tbody>
+</table>
+
+<h3>Понедельник</h3>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Имя</th>
+      <th scope="col">Старт</th>
+      <th scope="col">Финиш</th>
+      <th scope="col">Задачи</th>
+      <th scope="col">Время</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Куаныш</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <th scope="row">Акрам</th>
       <td>-</td>
       <td>-</td>
       <td>-</td>
@@ -36,7 +216,6 @@
 
   </tbody>
 </table>
-
 *** 
 <table>
   <thead>
