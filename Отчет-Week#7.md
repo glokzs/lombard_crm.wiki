@@ -175,7 +175,7 @@
       <td>16:00</td>
       <td>21:20</td>
       <td>тикет <a href="https://github.com/glokzs/lombard_crm/issues/108">#108</a></td>
-      <td>-</td>
+      <td>5 часов 20 минут</td>
     </tr>
 
   </tbody>
@@ -196,21 +196,29 @@
     <tr>
       <th scope="row">Куаныш</th>
       <td>19:20</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
+      <td>21:00</td>
+      <td>тикет <a href="https://github.com/glokzs/lombard_crm/issues/114">#114</a></td>
+      <td>1 час 40 минут</td>
     </tr>
+<tr>
+      <th scope="row">Акрам</th>
+      <td>15:00</td>
+      <td>17:30</td>
+      <td>написанием отчета за неделю</td>
+      <td>2 часа 30 минут</td>
+    </tr> 
     <tr>
       <th scope="row">Акрам</th>
       <td>18:30</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-    </tr>    <tr>
+      <td>21:00</td>
+      <td>Занимался написанием отчета за неделю</td>
+      <td>2 часа 30 минут</td>
+    </tr> 
+  <tr>
       <th scope="row">Евгений</th>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
+      <td>16:00</td>
+      <td>21:00</td>
+      <td>Тикеты <a href="https://github.com/glokzs/lombard_crm/issues/108">#108</a>,<a href="https://github.com/glokzs/lombard_crm/issues/109">#109</a>,<a href="https://github.com/glokzs/lombard_crm/issues/117">#117</a></td>
       <td>-</td>
     </tr>
 
@@ -227,15 +235,15 @@
   <tbody>
     <tr>
       <th scope="row">Куаныш - Разработчик</th>
-      <td> </td>
+      <td> 4 часа 10 минут </td>
     </tr>
     <tr>
       <th scope="row">Евгений - Разработчик</th>
-      <td> </td>
+      <td>21 часов  </td>
     </tr>
     <tr>
       <th scope="row">Акрам - Капитан - аналитик</th>
-      <td> </td>
+      <td>15 часов </td>
     </tr>
   </tbody>
 </table>
@@ -305,36 +313,20 @@
       <td>Выполнено</td>
     </tr>
 <tr>
-      <th scope="row">-</th>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/108">#108</a></th>
+      <td>Создать сущность Operation</td>
+      <td>Евгений</td>
+      <td>5 часов</td>
+      <td>5 часов</td>
+      <td>Выполнено</td>
     </tr>
 <tr>
-      <th scope="row">-</th>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-    </tr>
-<tr>
-      <th scope="row">-</th>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-    </tr>
-<tr>
-      <th scope="row">-</th>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/109">#109</a></th>
+      <td>Написать логику по заполнению модели Operation</td>
+      <td>Евгений</td>
+      <td>4 час</td>
+      <td>2 часа</td>
+      <td>Выполнено</td>
     </tr>
   </tbody>
   </table>
