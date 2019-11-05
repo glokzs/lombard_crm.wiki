@@ -15,23 +15,24 @@
   <tbody>
     <tr>
       <th scope="row">Куаныш</th>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
+      <td>19:00</td>
+      <td>20:00</td>
+      <td>Заполнение плана на неделю</td>
+      <td>1 час</td>
     </tr>
     <tr>
       <th scope="row">Акрам</th>
-      <td>22:10</td>
-      <td>23:30</td>
-      <td>Занимался написанием тикетов</td>
-      <td>1 час 20 минут</td>
-    </tr>    <tr>
+      <td>17:30</td>
+      <td>19:40</td>
+      <td>Разбор темы тестов</td>
+      <td>2 часа 10 минут</td>
+    </tr>    
+<tr>
       <th scope="row">Евгений</th>
-      <td>15:00</td>
-      <td>16:00</td>
-      <td>Тикет<a href="https://github.com/glokzs/lombard_crm/issues/99">#99</a></td>
-      <td>1 час</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
     </tr>
 
   </tbody>
