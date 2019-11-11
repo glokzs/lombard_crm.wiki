@@ -172,10 +172,10 @@ Week#8
     </tr>    
 <tr>
       <th scope="row">Евгений</th>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
+      <td>14:30</td>
+      <td>16:30</td>
+      <td>Читал лекции по поставке, тесты</td>
+      <td>2 часа</td>
     </tr>
   </tbody>
 </table>
