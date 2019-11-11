@@ -1,5 +1,4 @@
-[Week#8](https://docs.google.com/spreadsheets/d/1rnHrM2AV7AIIR48l1tsT3Qs0B-X5oLwUoL5tkN9AWNQ/edit?usp=sharing)
-
+Week#8
 
 <h3>Вторник</h3>
 <table>
@@ -34,10 +33,152 @@
       <td>-</td>
       <td>-</td>
     </tr>
-
   </tbody>
 </table>
 
+<h3>Среда</h3>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Имя</th>
+      <th scope="col">Старт</th>
+      <th scope="col">Финиш</th>
+      <th scope="col">Задачи</th>
+      <th scope="col">Время</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Куаныш</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <th scope="row">Акрам</th>
+      <td>18:30</td>
+      <td>21:00</td>
+      <td>Тесты, встреча с заказчиком</td>
+      <td>2 часа 30 минут</td>
+    </tr>    
+<tr>
+      <th scope="row">Евгений</th>
+      <td>17:30</td>
+      <td>21:00</td>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/99">#99</a></td>
+      <td>3 часа 30 минут</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Четверг</h3>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Имя</th>
+      <th scope="col">Старт</th>
+      <th scope="col">Финиш</th>
+      <th scope="col">Задачи</th>
+      <th scope="col">Время</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Куаныш</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <th scope="row">Акрам</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>    
+<tr>
+      <th scope="row">Евгений</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Пятница</h3>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Имя</th>
+      <th scope="col">Старт</th>
+      <th scope="col">Финиш</th>
+      <th scope="col">Задачи</th>
+      <th scope="col">Время</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Куаныш</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <th scope="row">Акрам</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>    
+<tr>
+      <th scope="row">Евгений</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Суббота</h3>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Имя</th>
+      <th scope="col">Старт</th>
+      <th scope="col">Финиш</th>
+      <th scope="col">Задачи</th>
+      <th scope="col">Время</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Куаныш</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <th scope="row">Акрам</th>
+      <td>14:30</td>
+      <td>18:00</td>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/110">#110</a></td>
+      <td>3 часа 30 минут</td>
+    </tr>    
+<tr>
+      <th scope="row">Евгений</th>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+  </tbody>
+</table>
 
 <table class="table">
   <thead class="thead-dark">
@@ -45,19 +186,24 @@
       <th scope="col">#Тикета</th>
       <th scope="col">Title Тикета</th>
       <th scope="col">Ответственный</th>
-      <th scope="col">Запланированно (часов)</th>
-      <th scope="col">Затрачено (часов)</th>
-      <th scope="col">Статус</th>
+      <th scope="col">Запланированно</th>
+      <th scope="col">Затрачено</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/103">#103</a></th>
-      <td>Переверстать залоговый билет вручную</td>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/99">#99</a></th>
+      <td>Написать функциональный тест на логирование и регистрацию нового пользователя</td>
+      <td>Евгений</td>
+      <td>2 часа</td>
+      <td>40 часов</td>
+    </tr>
+<tr>
+      <th scope="row"><a href="https://github.com/glokzs/lombard_crm/issues/110">#110</a></th>
+      <td>Тест на добавление клиента и займа</td>
       <td>Акрам</td>
-      <td>4 часа</td>
-      <td>3 часа 30 минут</td>
-      <td>Выполнено</td>
+      <td>2 часа</td>
+      <td>-</td>
     </tr>
   </tbody>
   </table>
