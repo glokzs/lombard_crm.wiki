@@ -136,10 +136,10 @@ Week#8
     </tr>    
 <tr>
       <th scope="row">Евгений</th>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
+      <td>17:30</td>
+      <td>20:00</td>
+      <td><a href="https://github.com/glokzs/lombard_crm/issues/123">#123</a></td>
+      <td>2 часа 30 минут</td>
     </tr>
   </tbody>
 </table>
@@ -266,7 +266,7 @@ Week#8
     </tr>
     <tr>
       <th scope="row">Евгений - Разработчик</th>
-      <td>5 часов 30 минут</td>
+      <td>8 часов</td>
     </tr>
     <tr>
       <th scope="row">Акрам - Разработчик</th>
