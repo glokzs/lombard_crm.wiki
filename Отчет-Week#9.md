@@ -52,10 +52,10 @@
 
 |# Тикета|# Title Тикета|	Ответственный|	Запланированно (часов)|	Затрачено (часов)	|Статус|
 |--|--|--|--|--|--|
-|110|<a href='https://github.com/glokzs/lombard_crm/issues/110'>тест на добавление клиента и займа</a>|Акрам|2:00|--|выполнено на 50%|
+|110|<a href='https://github.com/glokzs/lombard_crm/issues/110'>тест на добавление клиента и займа</a>|Акрам|2:00|8:00|выполнено на 50%|
 |134|<a href='https://github.com/glokzs/lombard_crm/issues/134'>Размещение и запуск проекта на сервере</a>|Евгений|3:00|16:00|В процессе|
-|114|<a href='https://github.com/glokzs/lombard_crm/issues/114'>Продление займа со штрафом/без штрафа</a>|Куаныш|5:00|--|Выполнено|
-|130|<a href='https://github.com/glokzs/lombard_crm/issues/130'>Выкуп с просрочкой.</a>|Куаныш|1:00|--|Выполнено|
+|114|<a href='https://github.com/glokzs/lombard_crm/issues/114'>Продление займа со штрафом/без штрафа</a>|Куаныш|5:00|5:00|Выполнено|
+|130|<a href='https://github.com/glokzs/lombard_crm/issues/130'>Выкуп с просрочкой.</a>|Куаныш|1:00|1:00|Выполнено|
 |135|<a href='https://github.com/glokzs/lombard_crm/issues/135'>Переместить .gitignore в корневой директорий</a>|Куаныш|1:00|--|Не выполнено|
 
 
